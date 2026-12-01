@@ -1,0 +1,23 @@
+{
+  "title": "you",
+  "author": "M.Graveyard",
+  "pic": "https://p2.music.126.net/KK6lEOnt-ADbrvT7cflDaQ==/109951163296300547.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://vercel-meting-api.musifei.org/api?server=netease&type=url&id=786262",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=786262",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "786262",
+  "server": "",
+  "duration": 215,
+  "reportedAt": "2026-12-01T11:21:21.549Z",
+  "archivedAt": "2026-12-01T11:21:42.478818+00:00",
+  "files": {
+    "audio": "song.mp3",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
