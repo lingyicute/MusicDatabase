@@ -1,0 +1,23 @@
+{
+  "title": "雪路",
+  "author": "wukino",
+  "pic": "https://p1.music.126.net/b8lK1EnGK5z6s_eWfOkt7w==/109951170951742987.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://vercel-meting-api.musifei.org/api?server=netease&type=url&id=2701880637",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=2701880637",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "2701880637",
+  "server": "",
+  "duration": 296,
+  "reportedAt": "2026-12-06T08:55:48.697Z",
+  "archivedAt": "2026-12-06T08:56:12.997768+00:00",
+  "files": {
+    "audio": "song.mp3",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
