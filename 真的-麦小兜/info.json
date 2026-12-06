@@ -1,0 +1,23 @@
+{
+  "title": "真的",
+  "author": "麦小兜",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003gI5AE2ymE2B.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://aqqmusic.tc.qq.com/C400000tZIn91l0M0K.m4a?guid=5030671&vkey=2DC15FD8EB597F7FA027D04695A487E91931C517B4314F0302A9BC068983E0A7DC66075413E541E4902B8586CA6C6FD3666B3D5DE06965A7__v2b9abb89&uin=&fromtag=120032",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=0032bGy14UxSyv",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "0032bGy14UxSyv",
+  "server": "",
+  "duration": 218,
+  "reportedAt": "2026-12-06T11:47:09.677Z",
+  "archivedAt": "2026-12-06T11:47:30.870566+00:00",
+  "files": {
+    "audio": "song.m4a",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
