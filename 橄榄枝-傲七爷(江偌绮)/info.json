@@ -1,0 +1,23 @@
+{
+  "title": "橄榄枝",
+  "author": "傲七爷(江偌绮)",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003ENmZe2MV1nn.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://aqqmusic.tc.qq.com/C400001LmYmT2RPzCT.m4a?guid=3425567&vkey=208DFFB19561DCD03DA4873F3FFD2D6C8DBA9B060BE38C655AEFC712E4146587CFAD626A1354C319F8BD8C98368126F61909A6CC26B4A05F__v2b9abbcf&uin=&fromtag=120032&src=C4000025TSin0q5jqV.m4a",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=001nGrkN3zgExy",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "001nGrkN3zgExy",
+  "server": "",
+  "duration": 210,
+  "reportedAt": "2026-12-08T15:47:08.684Z",
+  "archivedAt": "2026-12-08T15:47:47.187573+00:00",
+  "files": {
+    "audio": "song.m4a",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
