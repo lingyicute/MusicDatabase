@@ -1,0 +1,23 @@
+{
+  "title": "花",
+  "author": "傲七爷(江偌绮)",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003ENmZe2MV1nn.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://aqqmusic.tc.qq.com/C400004VrZiF1M4kyH.m4a?guid=5425094&vkey=624CDA3F586E85E61CC115BC28EC1D430677D3A7375C979E1309E92FBE12971D48AA8426664F952A4A9F410BE26870E4D5093BDC09A3EE36__v2b9ab50e&uin=&fromtag=120032",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=003sqRMu1AFgRq",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "003sqRMu1AFgRq",
+  "server": "",
+  "duration": 262,
+  "reportedAt": "2026-12-08T05:35:57.654Z",
+  "archivedAt": "2026-12-08T05:36:15.948057+00:00",
+  "files": {
+    "audio": "song.m4a",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
