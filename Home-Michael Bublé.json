@@ -1,0 +1,10 @@
+{
+  "title": "Home",
+  "author": "Michael Bublé",
+  "pic": "https://p2.music.126.net/4j_QmmM79nCe4B4ONRM3Nw==/109951172907590381.jpg",
+  "url": "https://vercel-meting-api.musifei.org/api?server=netease&type=url&id=26470630",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=26470630",
+  "songmid": "26470630",
+  "duration": 226,
+  "reportedAt": "2026-12-08T09:46:45.337Z"
+}
