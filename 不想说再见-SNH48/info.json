@@ -1,0 +1,23 @@
+{
+  "title": "不想说再见",
+  "author": "SNH48",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002BlKzG1THQry.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://aqqmusic.tc.qq.com/C400001A84Xe0BQkVL.m4a?guid=847753&vkey=BCEA5416450501C1FE6FD58558F647FB654A532C9F35F0A8ECA368839695DE71625CFDD132EAE33EDED6518FDA85DD8F9A67D8222133B2C3__v2b9abba8&uin=&fromtag=120032",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=001A84Xe0BQkVL",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "001A84Xe0BQkVL",
+  "server": "",
+  "duration": 209,
+  "reportedAt": "2026-12-12T11:47:26.146Z",
+  "archivedAt": "2026-12-12T11:47:43.781993+00:00",
+  "files": {
+    "audio": "song.m4a",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
