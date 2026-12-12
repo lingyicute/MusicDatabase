@@ -1,0 +1,23 @@
+{
+  "title": "浪漫花火",
+  "author": "麦小兜",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002gMrXM3YvcAm.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://aqqmusic.tc.qq.com/C400000Ry6sv0SBtKb.m4a?guid=4490523&vkey=D2F129DC84BC1BC3B83E81DC2CB0EDB77CF1A2431405EC1D3ED6FEBDA53577085C367A26EF04CD099E32B29CE04EA8FED2194281DFCA5D5C__v2b9ab652&uin=&fromtag=120032",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=00336m270edifR",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "00336m270edifR",
+  "server": "",
+  "duration": 204,
+  "reportedAt": "2026-12-12T05:09:10.185Z",
+  "archivedAt": "2026-12-12T05:09:29.121824+00:00",
+  "files": {
+    "audio": "song.m4a",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
