@@ -1,0 +1,23 @@
+{
+  "title": "临别之季",
+  "author": "锦零",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000006plI72NtsZm.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://aqqmusic.tc.qq.com/C400000DARtO2jQqLs.m4a?guid=82309&vkey=DA28CAC92F7FA307A03D4F7C42F2796BEADDC48ABE1D28A872DF465B02F8E416FBE73EB8CB7F71103F99A23E284C17CA4E7A79CB182F40B7__v2b9abba8&uin=&fromtag=120032",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=000JZNB90X24OS",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "000JZNB90X24OS",
+  "server": "",
+  "duration": 289,
+  "reportedAt": "2026-12-12T05:12:34.641Z",
+  "archivedAt": "2026-12-12T05:12:54.979861+00:00",
+  "files": {
+    "audio": "song.m4a",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
