@@ -1,0 +1,23 @@
+{
+  "title": "雨音苏打",
+  "author": "多多poi",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001tbzwi1hZzkU.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://aqqmusic.tc.qq.com/C400001AN0hm1oWGAX.m4a?guid=3363379&vkey=5434562BF7D50FC8DE3917BDC0D4B5997A4112E3157C0CE3FDD3F87C263098896F8EFA204BD5CFE7D7FF1033DF59C0443CE64534D78839CE__v2b9ab50d&uin=&fromtag=120032",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=000brtL02TStAx",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "000brtL02TStAx",
+  "server": "",
+  "duration": 198,
+  "reportedAt": "2026-12-12T05:16:23.761Z",
+  "archivedAt": "2026-12-12T05:16:49.308836+00:00",
+  "files": {
+    "audio": "song.m4a",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
