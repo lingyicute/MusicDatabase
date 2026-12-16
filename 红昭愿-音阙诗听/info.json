@@ -1,21 +1,21 @@
 {
   "title": "红昭愿",
   "author": "音阙诗听",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/8ltR3o9R8uJ9_5Cc71cDhA==/109951162951242154.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=452986458",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "452986458",
   "duration": 173.217,
   "reportedAt": null,
   "archivedAt": "2026-10-22T14:58:02.876148+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "已下载歌曲_174首.zip",
     "filename": "红昭愿-音阙诗听.mp3",
     "originalSha256": "1df93a21d3b1a9bb7416196512d664d0219777c4daad2da8ec93c5e2f7d51704"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

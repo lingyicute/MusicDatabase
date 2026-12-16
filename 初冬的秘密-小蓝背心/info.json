@@ -1,21 +1,21 @@
 {
   "title": "初冬的秘密",
   "author": "小蓝背心",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/X31oWtZjl1EWElfEgX-1dw==/109951174135058585.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=2664482397",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "2664482397",
   "duration": 197.521,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.413001+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "初冬的秘密-小蓝背心.mp3",
     "originalSha256": "8072d097faa2a0b05a6129075c7ec96e3e3ef1c3a518500c65a791c4e718e30e"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

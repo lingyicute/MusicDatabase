@@ -1,21 +1,21 @@
 {
   "title": "我还是想再问你",
   "author": "于睿迪",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000000uBl9c2RJTpq.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=003TKeig0mQSE4",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "003TKeig0mQSE4",
   "duration": 211.057,
   "reportedAt": null,
   "archivedAt": "2026-10-23T05:03:39.165283+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "Download.zip",
     "filename": "我还是想再问你-于睿迪.mp3",
     "originalSha256": "720a40e2921c07a1f06e85343add4a66bfcc12e3fa85de4c67acfe256d184aba"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

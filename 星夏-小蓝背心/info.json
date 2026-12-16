@@ -1,21 +1,21 @@
 {
   "title": "星夏",
   "author": "小蓝背心",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/k9phCIPCQZh_xdAQ3TCVMg==/109951167205833666.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1932465780",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1932465780",
   "duration": 209.267,
   "reportedAt": null,
   "archivedAt": "2026-10-22T14:58:02.876148+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "已下载歌曲_174首.zip",
     "filename": "星夏-小蓝背心.mp3",
     "originalSha256": "fb41864b86cdb8020edede1c8910776eed83716fc9baa6aa0249438bcf9f0192"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

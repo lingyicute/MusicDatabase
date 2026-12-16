@@ -1,21 +1,21 @@
 {
   "title": "Slowly",
   "author": "yihuik苡慧",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M0000046q6al323BUY.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=003fubEX32DWsD",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "003fubEX32DWsD",
   "duration": 201.479,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "Slowly-yihuik苡慧.mp3",
     "originalSha256": "b202c0c939a62f33de83eb7baa2d72e60af5853017daa5f52b14030adb38cedb"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

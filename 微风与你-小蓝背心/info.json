@@ -1,21 +1,21 @@
 {
   "title": "微风与你",
   "author": "小蓝背心",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/g2nuK_EoKgyv4u8h2CF0VA==/109951173694352960.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1971700399",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1971700399",
   "duration": 211.456,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "微风与你-小蓝背心.mp3",
     "originalSha256": "a89007e261d8e2fda89f603ecdac4cf23b0ff089691a8ed49a4f82e32bd19ac3"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

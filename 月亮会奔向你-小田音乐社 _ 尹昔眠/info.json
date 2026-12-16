@@ -1,21 +1,21 @@
 {
   "title": "月亮会奔向你",
   "author": "小田音乐社 / 尹昔眠",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/p1SCFn8sXczIIFN1pQaIUQ==/109951166713114840.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1902223965",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1902223965",
   "duration": 210.891,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "月亮会奔向你-小田音乐社 _ 尹昔眠.mp3",
     "originalSha256": "0336fc8b800459760fecb7eecb703039a3d745c105fd8968956a38916114ff04"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

@@ -1,21 +1,21 @@
 {
   "title": "Ring Ring Ring",
   "author": "不是花火呀",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000003nL9vS3cgDRJ.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=002e7RHm3JOg2g",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "002e7RHm3JOg2g",
   "duration": 198.673,
   "reportedAt": null,
   "archivedAt": "2026-10-22T14:58:02.876148+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "已下载歌曲_174首.zip",
     "filename": "Ring Ring Ring-不是花火呀.mp3",
     "originalSha256": "a0f2c58a57f49f05b5c0a5e32462050559f7a8c16afa2910168bd6db16c9ac1a"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

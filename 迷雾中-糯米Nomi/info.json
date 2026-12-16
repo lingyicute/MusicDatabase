@@ -1,21 +1,21 @@
 {
   "title": "迷雾中",
   "author": "糯米Nomi",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000003jEzH80BpIkJ.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=003A1BIR1K4i3G",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "003A1BIR1K4i3G",
   "duration": 221.946,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "迷雾中-糯米Nomi.mp3",
     "originalSha256": "83b791235ae3ccfadf580f3c06bfe3599b370e4ca3cbc232d259756163c88892"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

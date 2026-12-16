@@ -1,21 +1,21 @@
 {
   "title": "我想我会",
   "author": "尹露浠",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/Zau4Yuchf3GyCBCIqQepww==/109951173269366562.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=2056203126",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "2056203126",
   "duration": 235.385,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "我想我会-尹露浠.mp3",
     "originalSha256": "05b71b95108e4df9122ab736308e4f77984cf8f8c21c0f74841b41dd89019897"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

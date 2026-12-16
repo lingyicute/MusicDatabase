@@ -1,21 +1,21 @@
 {
   "title": "蜜柚恋",
   "author": "雷米",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/AffIb4Ag-qkDBHTL4WC0CQ==/109951163414423522.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1294556994",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1294556994",
   "duration": 209.895,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.586469+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "蜜柚恋-雷米.mp3",
     "originalSha256": "4f97624e4dd0a0c3c5b14527d6541f06f024faf92d5399e4191e2f195fe68517"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

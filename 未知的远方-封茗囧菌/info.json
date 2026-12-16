@@ -1,21 +1,21 @@
 {
   "title": "未知的远方",
   "author": "封茗囧菌",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000001MdyEa0RDbHt.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=000O59dP0QSuSq",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "000O59dP0QSuSq",
   "duration": 212.81,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "未知的远方-封茗囧菌.mp3",
     "originalSha256": "8ff4d1f13860ffdffcefb3486867340f37a82e8d135702f8c4490dc4e89907fb"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

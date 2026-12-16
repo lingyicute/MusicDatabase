@@ -1,21 +1,21 @@
 {
   "title": "那些年",
   "author": "Uu (刘梦妤)",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/CwBZR2dRRwmFTEtTj7i52A==/109951165104692167.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1459673896",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1459673896",
   "duration": 295.325,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.614141+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "那些年-Uu (刘梦妤).mp3",
     "originalSha256": "bb91b8975aac517fdc6b35ae3072d8ee91becbb27a4bca4ad62dd1cfa1f6f47c"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

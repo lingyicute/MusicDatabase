@@ -1,21 +1,21 @@
 {
   "title": "总会懂",
   "author": "子非鱼",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000003IBim82Iqkn6.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=003RApRK2GeF2O",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "003RApRK2GeF2O",
   "duration": 216.625,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.458162+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "总会懂-子非鱼.mp3",
     "originalSha256": "b8a6657a2dab1fef9927ea84446bd5ae6ba83933d347a201a8bcf1260df23edb"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

@@ -1,21 +1,21 @@
 {
   "title": "有形的翅膀",
   "author": "张韶涵",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/NJHCD1yQEkEgpmJF0ZxmaQ==/109951174418938701.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=25640409",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "25640409",
   "duration": 216.107,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "有形的翅膀-张韶涵.mp3",
     "originalSha256": "2a3ea00365e41a28e2aaaca5ff7f22cf4c9f3768a909b927b325f59e252851e0"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

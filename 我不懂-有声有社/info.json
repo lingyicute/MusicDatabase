@@ -1,21 +1,21 @@
 {
   "title": "我不懂",
   "author": "有声有社",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/8Z3unj1X62Va6rvdsl2JVw==/109951164343203035.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1388574687",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1388574687",
   "duration": 241.467,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.488538+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "我不懂-有声有社.mp3",
     "originalSha256": "5f22792872f9b6c4fd45652aecfe08744bf911ef4015e1be047a69d91a232b67"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

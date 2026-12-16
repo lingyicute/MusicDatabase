@@ -1,21 +1,21 @@
 {
   "title": "每朵花都会盛开",
   "author": "爱朵女孩",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M0000047Txo80QPfwz.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=001CSE0d3Md6j2",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "001CSE0d3Md6j2",
   "duration": 233.684,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "每朵花都会盛开-爱朵女孩.mp3",
     "originalSha256": "9321a3f155b0d6000bdd5f88a93ff7805958c815101283018deea0f29a5d2741"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

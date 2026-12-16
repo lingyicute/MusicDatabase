@@ -1,21 +1,21 @@
 {
   "title": "半熟半生",
   "author": "小田音乐社 / 尹昔眠",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/jxR3WEM8fVaAHo8HxOkKmA==/109951173694678713.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1851302992",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1851302992",
   "duration": 215.711,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.429981+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "半熟半生-小田音乐社 _ 尹昔眠.mp3",
     "originalSha256": "27730f40f791931c0ec4b1364e6d789739ed84701cc5bc749fc9f45a77bab986"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

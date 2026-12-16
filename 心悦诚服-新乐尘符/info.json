@@ -1,21 +1,21 @@
 {
   "title": "心悦诚服",
   "author": "新乐尘符",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/CIqe49O5PBqFQd3pIzfjdQ==/109951163386928256.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=863967020",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "863967020",
   "duration": 247.826,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "心悦诚服-新乐尘符.mp3",
     "originalSha256": "fb5362a48d9d7b692dee759a51c41cbe0d5eaf50e2c59754eb0ed06f64e0e257"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

@@ -1,21 +1,21 @@
 {
   "title": "做自己的光，不需要太亮",
   "author": "善宇",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/5Xo7SygXWBxvz6TaLK-nWA==/109951169581138173.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=2154876347",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "2154876347",
   "duration": 151.071,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "做自己的光，不需要太亮-善宇.mp3",
     "originalSha256": "3b7b39d0238964e81ecc38012bbd55b2da9307dc5452a3bdaf7aa97b93be073d"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

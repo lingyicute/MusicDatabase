@@ -1,21 +1,21 @@
 {
   "title": "约好",
   "author": "双笙 (陈元汐)",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/v_fO14e51iJ6jgbpycdQHA==/109951168171096074.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=2008986903",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "2008986903",
   "duration": 277.368,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.563319+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "约好-双笙 (陈元汐).mp3",
     "originalSha256": "0d0c0e089bfc3ee0fc392a0b7970eaa5df41ab37491ff7bc477e6eda1c49ed1f"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

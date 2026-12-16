@@ -1,21 +1,21 @@
 {
   "title": "明天见",
   "author": "小蓝背心",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/h4HOTIve4UUM1StK4Fatbw==/109951173694673844.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=2116402049",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "2116402049",
   "duration": 201.905,
   "reportedAt": null,
   "archivedAt": "2026-10-23T05:03:39.165283+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "Download.zip",
     "filename": "明天见-小蓝背心.mp3",
     "originalSha256": "a780649132f56573aab20070e424f4d5fe936e25ddd7806e5d84155a912c5580"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

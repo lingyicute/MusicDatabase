@@ -1,21 +1,21 @@
 {
   "title": "焰火",
   "author": "周深",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/UIGkeUUZAz-rLuZYWRVxsg==/109951168038705399.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1996256615",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1996256615",
   "duration": 283.707,
   "reportedAt": null,
   "archivedAt": "2026-10-22T14:58:02.876148+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "已下载歌曲_174首.zip",
     "filename": "焰火-周深.mp3",
     "originalSha256": "6bd3828c6c6d5e0393fcf802a4414eb4c86d708cadb39fc04a7f95fd0eef22f5"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

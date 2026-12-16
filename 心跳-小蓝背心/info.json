@@ -1,21 +1,21 @@
 {
   "title": "心跳",
   "author": "小蓝背心",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/DbKLWlL2NPhQ3TVXrqX_DA==/109951167642911242.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1931270733",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1931270733",
   "duration": 216.706,
   "reportedAt": null,
   "archivedAt": "2026-10-23T05:03:39.165283+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "Download.zip",
     "filename": "心跳-小蓝背心.mp3",
     "originalSha256": "b679c4a5b6653dba874583df3f29d4cc4943bef10bef5a028791011929d82b73"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

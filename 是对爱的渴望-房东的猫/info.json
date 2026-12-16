@@ -1,21 +1,21 @@
 {
   "title": "是对爱的渴望",
   "author": "房东的猫",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/4ik5Lc5NC-gVBGftl1moPA==/109951167312705578.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1939467628",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1939467628",
   "duration": 180.983,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "是对爱的渴望-房东的猫.mp3",
     "originalSha256": "60c326d31389c60ff880ada349c9402c0bf82336c8ed4129757bc9d9e79ecbe3"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

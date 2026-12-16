@@ -1,21 +1,21 @@
 {
   "title": "Money Much（钞级夏天）",
   "author": "赵希予",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000001TZUKt1EUyzQ.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=001RbYtu4RlTS9",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "001RbYtu4RlTS9",
   "duration": 195.161,
   "reportedAt": null,
   "archivedAt": "2026-10-23T05:03:39.165283+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "Download.zip",
     "filename": "Money Much（钞级夏天）-赵希予.mp3",
     "originalSha256": "7db62fdd214c03a432e3bc9259e8b44922ba2ab3e52967335c2deb8cb9c0dc41"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

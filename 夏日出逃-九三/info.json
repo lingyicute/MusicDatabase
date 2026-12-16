@@ -1,21 +1,21 @@
 {
   "title": "夏日出逃",
   "author": "九三",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000000vOBiL4dmash.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=000anu5c19af87",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "000anu5c19af87",
   "duration": 195.556,
   "reportedAt": null,
   "archivedAt": "2026-10-22T14:58:02.876148+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "已下载歌曲_174首.zip",
     "filename": "夏日出逃-九三.mp3",
     "originalSha256": "94d086118e49fcfa087b5a2a265d27564b44a9bd73d64f80f7d113cd0ef7cfec"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

@@ -1,21 +1,21 @@
 {
   "title": "漫长的告白",
   "author": "双笙 (陈元汐)",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/Tmd13EJr8l6IwOg51iIEsg==/109951165641437795.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1813221056",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1813221056",
   "duration": 288.301,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "漫长的告白-双笙 (陈元汐).mp3",
     "originalSha256": "02a7bc6c2cd764e9e6fc166012b37bd94be30a92836af405ed7a3a5bc531da6d"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

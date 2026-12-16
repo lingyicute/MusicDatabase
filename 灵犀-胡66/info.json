@@ -5,11 +5,11 @@
   "picOk": true,
   "coverError": null,
   "url": "https://vercel-meting-api.musifei.org/api?server=netease&type=url&id=1961257448",
-  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1961257448",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=003fFz9D1QUW1h",
   "lrcOk": true,
   "lyricError": null,
   "songmid": "1961257448",
-  "server": "",
+  "server": "netease",
   "duration": 235,
   "reportedAt": "2026-10-22T04:00:51.385Z",
   "archivedAt": "2026-10-22T04:01:12.957983+00:00",
@@ -19,5 +19,6 @@
     "lyric": "lyric.lrc",
     "coverEmbedded": true,
     "tagsWritten": true
-  }
+  },
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00"
 }

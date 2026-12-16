@@ -1,21 +1,21 @@
 {
   "title": "Natural",
   "author": "Imagine Dragons",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/NntpAwdmeoD1szHvaNiGDA==/109951163650014211.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1294378245",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1294378245",
   "duration": 189.467,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.339890+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "Natural-Imagine Dragons.mp3",
     "originalSha256": "a9f9216f2cf09dd800d10610576c9abfd4e0c174dc2f43db16dc0905d72c1980"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

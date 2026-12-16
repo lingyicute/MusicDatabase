@@ -1,21 +1,21 @@
 {
   "title": "别怕再见",
   "author": "房东的猫",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000003MQp6H2Peuj3.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=000lEhur4S7u6c",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "000lEhur4S7u6c",
   "duration": 261.725,
   "reportedAt": null,
   "archivedAt": "2026-10-23T05:03:39.165283+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "Download.zip",
     "filename": "别怕再见-房东的猫.mp3",
     "originalSha256": "48f019d9dff55cc93321be92845de4a1197cf4a1781c6ccfbac6a44d508a2966"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

@@ -1,21 +1,21 @@
 {
   "title": "盲盒",
   "author": "小蓝背心 / 飞行工作室",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/3mkIXcXscB8b9H2J1djotg==/109951173694707478.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1929072878",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1929072878",
   "duration": 206.355,
   "reportedAt": null,
   "archivedAt": "2026-10-23T05:03:39.165283+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "Download.zip",
     "filename": "盲盒-小蓝背心&飞行工作室.mp3",
     "originalSha256": "4e7d075388a3c6f228610ee2facfd415c7d49c494a7999b55ec3da8e220afc4a"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

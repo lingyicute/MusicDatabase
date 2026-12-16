@@ -1,21 +1,21 @@
 {
   "title": "玻璃糖",
   "author": "冯提莫",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000003qSRgv2iAFgR.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=001NiGrE2uXJkj",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "001NiGrE2uXJkj",
   "duration": 219.542,
   "reportedAt": null,
   "archivedAt": "2026-10-23T05:03:39.165283+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "Download.zip",
     "filename": "玻璃糖-冯提莫.mp3",
     "originalSha256": "cd7380c1f9b027e2e61e3e8d809551f6186af3a724cce39f9ab393e5dac4fd14"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

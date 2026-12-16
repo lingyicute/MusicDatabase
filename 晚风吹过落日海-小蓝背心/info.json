@@ -1,21 +1,21 @@
 {
   "title": "晚风吹过落日海",
   "author": "小蓝背心",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/IfGndDM8xZBFrrXovr_vXw==/109951173696611612.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1981000020",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1981000020",
   "duration": 202.733,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.515232+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "晚风吹过落日海-小蓝背心.mp3",
     "originalSha256": "89f182f39fb831817b46521b76dfd1e51043de6a690cb01c55b85ec307ad4e59"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

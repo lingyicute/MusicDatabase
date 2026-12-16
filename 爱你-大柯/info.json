@@ -1,21 +1,21 @@
 {
   "title": "爱你",
   "author": "大柯",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000000ZIdsO3NrYPe.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=001AGjGX19pRZ0",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "001AGjGX19pRZ0",
   "duration": 206.602,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.552711+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "爱你-大柯.mp3",
     "originalSha256": "5de24c8fe2b4e5f28b97a4d22b6bf7a055b61ed9e4f2142726370efb3d9432ce"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

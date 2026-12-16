@@ -1,21 +1,21 @@
 {
   "title": "就是爱(This is Love)",
   "author": "小蓝背心",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/FkP5Y3Nvkpsj7OzKBKVwNg==/109951173695796624.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=3331933933",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "3331933933",
   "duration": 198.261,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.449563+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "就是爱(This is Love)-小蓝背心.mp3",
     "originalSha256": "32d3cb16471e6faa89197ba6884d74b1be92b4b416859ae74d2245899bf90d49"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

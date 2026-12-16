@@ -1,21 +1,21 @@
 {
   "title": "恋爱叮咚 (Love Dingdong)",
   "author": "很美味",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/ukqOX72HcUEQGazXUbDCWg==/109951169424303152.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=003dZ3xz18LUeO",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "2137091415",
   "duration": 142.149,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "恋爱叮咚 (Love Dingdong)-很美味.mp3",
     "originalSha256": "1bdc9c6f4ffd5158e9801eb22fd45e2d3bf3e556f430d09e30e0330e2fc51c9b"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

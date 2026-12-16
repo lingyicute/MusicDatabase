@@ -1,21 +1,21 @@
 {
   "title": "别念旧",
   "author": "有声有社",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/L8_eB9qZBZ2ZU2ZGZPJIQQ==/109951164416191788.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1395794329",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1395794329",
   "duration": 191.285,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.421386+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "别念旧-有声有社.mp3",
     "originalSha256": "46942d2e3b905340d9175e557161e25702ddcf2d49b6f6c232185eda59e5c708"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

@@ -1,21 +1,21 @@
 {
   "title": "再次与你同行",
   "author": "熊大 / 熊二 / 光头强",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/fYUFFw7jDkRM1Fa_nx20nw==/109951169248834783.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=2116106898",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "2116106898",
   "duration": 240.909,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "再次与你同行-熊大 _ 熊二 _ 光头强.mp3",
     "originalSha256": "aa44c5bc991550c1a6fa100e960ba985999ed93c6decb4a255a5a3db80a796c3"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

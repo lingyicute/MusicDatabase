@@ -1,21 +1,21 @@
 {
   "title": "穿越时空拥抱你",
   "author": "陈子晴",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/8U7XjorM-2s-0yq2cqlECQ==/109951168502388741.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=2034118868",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "2034118868",
   "duration": 220.299,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "穿越时空拥抱你-陈子晴.mp3",
     "originalSha256": "e41ca2dd16ff432133b5836842f149236044c70b9af1aa618bf9e0bff7cec3a1"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

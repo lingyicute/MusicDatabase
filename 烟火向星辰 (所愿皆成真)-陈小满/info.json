@@ -1,21 +1,21 @@
 {
   "title": "烟火向星辰 (所愿皆成真)",
   "author": "陈小满",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000000L3Gcv4ctLHc.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=004Ju3vR0erutp",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "004Ju3vR0erutp",
   "duration": 209.613,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "烟火向星辰 (所愿皆成真)-陈小满.mp3",
     "originalSha256": "a7ce550fffa9c879d767e63a807365d954df0e07e9e860462fd1a9bec48625c9"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

@@ -1,21 +1,21 @@
 {
   "title": "乘风远行",
   "author": "邢艺苗 / 音药配方",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000003GnkVE0gNLoK.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=000VskXZ3ZA883",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "000VskXZ3ZA883",
   "duration": 194.167,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "乘风远行-邢艺苗 _ 音药配方.mp3",
     "originalSha256": "3b0c01e23c66d9f3a3a0d3c56b6aeee8e10769728f9a249c8c6281bd32c8d2d2"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

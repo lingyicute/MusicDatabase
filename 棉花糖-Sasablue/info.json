@@ -1,21 +1,21 @@
 {
   "title": "棉花糖",
   "author": "Sasablue",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M0000038znjO4O4BPi.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=001AYk0Y1BBLjw",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "001AYk0Y1BBLjw",
   "duration": 232.041,
   "reportedAt": null,
   "archivedAt": "2026-10-21T11:14:45.532394+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads.rar",
     "filename": "棉花糖-Sasablue.mp3",
     "originalSha256": "73e0b7a8aeb2f8bab576c3e1b7f787d5d7e102b049fa2eb00fed2dc82a2e4850"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

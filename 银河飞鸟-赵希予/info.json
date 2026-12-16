@@ -1,21 +1,21 @@
 {
   "title": "银河飞鸟",
   "author": "赵希予",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R800x800M000002HrIEf1FG5gl.jpg",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=002SSmnc3cLYcM",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "002SSmnc3cLYcM",
   "duration": 214.958,
   "reportedAt": null,
   "archivedAt": "2026-10-22T14:58:02.876148+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "已下载歌曲_174首.zip",
     "filename": "银河飞鸟-赵希予.mp3",
     "originalSha256": "a5f33a0f46e8fa84e50cf5956f7e9040e7ba5f8fe1dfc7756f12165bc8aea2db"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "tencent"
 }

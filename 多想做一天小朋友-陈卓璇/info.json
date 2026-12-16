@@ -1,21 +1,21 @@
 {
   "title": "多想做一天小朋友",
   "author": "陈卓璇",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/TW3q8AV3-6CDYHw5rY6o7A==/109951168638576096.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=2050624680",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "2050624680",
   "duration": 252.601,
   "reportedAt": null,
   "archivedAt": "2026-10-22T05:39:08.678257+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "downloads-20261022.rar",
     "filename": "多想做一天小朋友-陈卓璇.mp3",
     "originalSha256": "1096bc60e1e808ba6c88099f7b073af7428b31c73f6acb570d943e68b6f6fc32"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

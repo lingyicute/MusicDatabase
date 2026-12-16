@@ -1,21 +1,21 @@
 {
   "title": "晚风快递",
   "author": "蓝心羽",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p1.music.126.net/Xrc1j8nAfJXHAGMIAlDKWQ==/109951167534772091.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1954914350",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1954914350",
   "duration": 200.989,
   "reportedAt": null,
   "archivedAt": "2026-10-22T14:58:02.876148+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "已下载歌曲_174首.zip",
     "filename": "晚风快递-蓝心羽.mp3",
     "originalSha256": "1010f086845f8feed20cafa38beaf6955363d23bfb5c72cff8449b3aa57f6355"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }

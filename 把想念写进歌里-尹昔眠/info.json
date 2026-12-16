@@ -1,21 +1,21 @@
 {
   "title": "把想念写进歌里",
   "author": "尹昔眠",
-  "pic": "",
-  "picOk": false,
-  "coverError": "no_url",
+  "pic": "https://p2.music.126.net/RwdK_VJTew7OxUMRwSA-oQ==/109951173694666350.jpg?param=600y600",
+  "picOk": true,
+  "coverError": null,
   "url": "",
-  "lrc": "",
-  "lrcOk": false,
-  "lyricError": "no_url",
-  "songmid": "",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1950923727",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1950923727",
   "duration": 208.565,
   "reportedAt": null,
   "archivedAt": "2026-10-22T14:58:02.876148+00:00",
   "files": {
     "audio": "song.mp3",
-    "cover": null,
-    "lyric": null,
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
     "coverEmbedded": false,
     "tagsWritten": true
   },
@@ -24,5 +24,8 @@
     "archive": "已下载歌曲_174首.zip",
     "filename": "把想念写进歌里-尹昔眠.mp3",
     "originalSha256": "2b94db1d0726f83a69c408bad0b6c7f15c4edc7ed072c0938db8e75bbd23d926"
-  }
+  },
+  "refetchedCoverAt": "2026-12-16T13:59:35+00:00",
+  "refetchedLyricAt": "2026-12-16T13:59:35+00:00",
+  "server": "netease"
 }
