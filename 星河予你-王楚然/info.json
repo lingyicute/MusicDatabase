@@ -1,0 +1,23 @@
+{
+  "title": "星河予你",
+  "author": "王楚然",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002ldpfR3HKRfJ.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://aqqmusic.tc.qq.com/C4000016oKq74OH9cA.m4a?guid=2972403&vkey=9FA0140FD5A65A0CD9C7B88800068EE61252B22383EFF248D0657A01F1370469C8935B5AEEDF297162A6F1A92EC26D4DAE1DCBEF79D6133B__v2b9ab326&uin=&fromtag=120032",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=001MqSgN2pwT24",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "001MqSgN2pwT24",
+  "server": "",
+  "duration": 256,
+  "reportedAt": "2026-12-19T06:55:23.686Z",
+  "archivedAt": "2026-12-19T06:56:01.076926+00:00",
+  "files": {
+    "audio": "song.m4a",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
