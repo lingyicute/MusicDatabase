@@ -1,0 +1,23 @@
+{
+  "title": "草木青时",
+  "author": "酷丘 / 洛天依",
+  "pic": "https://p2.music.126.net/J-Iep74u0TxdkddeZSFP8A==/109951172840375917.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://vercel-meting-api.musifei.org/api?server=netease&type=url&id=3355892493",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=3355892493",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "3355892493",
+  "server": "",
+  "duration": 228,
+  "reportedAt": "2026-12-19T14:35:25.903Z",
+  "archivedAt": "2026-12-19T14:36:09.259594+00:00",
+  "files": {
+    "audio": "song.mp3",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
