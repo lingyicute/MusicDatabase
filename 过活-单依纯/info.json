@@ -1,0 +1,23 @@
+{
+  "title": "过活",
+  "author": "单依纯",
+  "pic": "https://p1.music.126.net/jTLjykNmGO4NqVUaC-i-Eg==/109951174498623279.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://vercel-meting-api.musifei.org/api?server=netease&type=url&id=3675918129",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=3675918129",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "3675918129",
+  "server": "",
+  "duration": 295,
+  "reportedAt": "2026-12-20T22:57:59.398Z",
+  "archivedAt": "2026-12-20T23:00:22.874545+00:00",
+  "files": {
+    "audio": "song.mp3",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
