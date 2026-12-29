@@ -1,0 +1,23 @@
+{
+  "title": "Holy Spirit",
+  "author": "Prozak",
+  "pic": "https://p2.music.126.net/oEV3UAyS0ExFunsoLyscqA==/109951174293610540.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://vercel-meting-api.musifei.org/api?server=netease&type=url&id=1878660019",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=netease&type=lrc&id=1878660019",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "1878660019",
+  "server": "",
+  "duration": 232,
+  "reportedAt": "2026-12-29T03:17:38.272Z",
+  "archivedAt": "2026-12-29T03:18:05.124087+00:00",
+  "files": {
+    "audio": "song.mp3",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
