@@ -1,0 +1,23 @@
+{
+  "title": "トコハナ (color palette ~2018 Black~)",
+  "author": "やなぎなぎ (柳凪)",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000023iyDu4M8UKB.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://aqqmusic.tc.qq.com/C400003VNms32qGGxm.m4a?guid=7798441&vkey=C5569530BD2C72444AE0DFCFA9601E0EBF3C898BA1A8E9B84279A715F41807E4213FC09B69B00252F4B901968730AE577B2BEDB67D203C5E__v2b9abcc4&uin=&fromtag=120032",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=003VNms32qGGxm",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "003VNms32qGGxm",
+  "server": "",
+  "duration": 396,
+  "reportedAt": "2026-12-31T14:54:21.362Z",
+  "archivedAt": "2026-12-31T14:54:41.638303+00:00",
+  "files": {
+    "audio": "song.m4a",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}

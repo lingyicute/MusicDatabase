@@ -1,0 +1,23 @@
+{
+  "title": "踊子アグネアのテーマ",
+  "author": "西木康智",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001coOdl0b866V.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://aqqmusic.tc.qq.com/C400003kYjvm3aNegc.m4a?guid=6642103&vkey=54591C3E2394F9577714C756C9F352F59A8F6F3E02E4199194A683F4D300CE0F18C0D6C69E086B724E5F9D7FADA1EE06114A00645F5D4B6E__v2b9aae5a&uin=&fromtag=120032",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=003kYjvm3aNegc",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "003kYjvm3aNegc",
+  "server": "",
+  "duration": 212,
+  "reportedAt": "2026-12-31T14:54:17.855Z",
+  "archivedAt": "2026-12-31T14:54:45.668538+00:00",
+  "files": {
+    "audio": "song.m4a",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
