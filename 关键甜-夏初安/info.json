@@ -1,0 +1,23 @@
+{
+  "title": "关键甜",
+  "author": "夏初安",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R300x300M00000343F2v22EZhg.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://aqqmusic.tc.qq.com/C400000RvFPz3D9uLh.m4a?guid=53773&vkey=8000C69BC36B0178186CDBEC9101576D00DDE4FAF62EDBA3199FC7172D9B64CD1E9588F0BAF9D12CE402F33313E3912C481F8609930F4586__v2b9ab334&uin=&fromtag=120032",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=002XG3zZ44SjqL",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "002XG3zZ44SjqL",
+  "server": "",
+  "duration": 165,
+  "reportedAt": "2027-01-01T09:30:30.913Z",
+  "archivedAt": "2027-01-01T09:30:52.372621+00:00",
+  "files": {
+    "audio": "song.m4a",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
