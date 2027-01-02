@@ -1,0 +1,23 @@
+{
+  "title": "不重要",
+  "author": "苏二零",
+  "pic": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003paZmT2O0kQE.jpg",
+  "picOk": true,
+  "coverError": null,
+  "url": "https://aqqmusic.tc.qq.com/C400003JQggt18dOHd.m4a?guid=4757491&vkey=907EE52E15951419C8E1F32D324AF3C7EFAC74DA95A203A5FD56E751969CE4EBFF90C05192BF660F09C013B0DE718CBFB73398216E1FE751__v2b9aae5c&uin=&fromtag=120032",
+  "lrc": "https://vercel-meting-api.musifei.org/api?server=tencent&type=lrc&id=003JQggt18dOHd",
+  "lrcOk": true,
+  "lyricError": null,
+  "songmid": "003JQggt18dOHd",
+  "server": "",
+  "duration": 189,
+  "reportedAt": "2027-01-02T07:42:02.072Z",
+  "archivedAt": "2027-01-02T07:42:19.285864+00:00",
+  "files": {
+    "audio": "song.m4a",
+    "cover": "cover.jpg",
+    "lyric": "lyric.lrc",
+    "coverEmbedded": true,
+    "tagsWritten": true
+  }
+}
